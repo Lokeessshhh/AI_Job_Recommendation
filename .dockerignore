@@ -1,0 +1,33 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+data/*.db
+data/scraped_jobs/*.json
+data/recommended_jobs_*.json
+logs/*.log
+
+# Browser
+browser_profile/
+
+# Env
+.env
+
+# Docs
+*.md

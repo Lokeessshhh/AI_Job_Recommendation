@@ -1,0 +1,77 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# ── Virtual Environment ──
+.venv/
+venv/
+ENV/
+env/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Environment & Secrets ──
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# ── Data (Local) ──
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Browser Profiles ──
+browser_profile/
+
+# ── Logs ──
+*.log
+logs/
+
+# ── Uploads ──
+data/_upload_*
+
+# ── Temporary ──
+tmp/
+temp/
+*.tmp
+
+# ── Docker ──
+# Keep docker-compose.yml and Dockerfile
+# Ignore docker volumes
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+
+# ── Testing ──
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ── Type Checking ──
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ── Build ──
+*.whl
+*.tar.gz
